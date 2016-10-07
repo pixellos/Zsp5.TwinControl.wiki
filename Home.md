@@ -3,7 +3,8 @@
 #Technologies
 
 ###Asp.Net
-###SignalR for UI<->Server and Server<->Matrix Controller communication
+###SignalR for UI<->Server
+### WCF Server<->Matrix Controller communication
 ###Asp.Net Identity for user management, authentication
 
 ###BootStrap Framework for UI Rapid Development 
